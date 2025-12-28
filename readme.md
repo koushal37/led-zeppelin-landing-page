@@ -29,7 +29,7 @@ Since this project uses the Tailwind CSS CDN, there is **no build step** require
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/led-zeppelin-tribute.git](https://github.com/your-username/led-zeppelin-tribute.git)
+    git clone [https://github.com/koushal37/led-zeppelin-tribute.git](https://github.com/koushal37/led-zeppelin-tribute.git)
     ```
 2.  **Open the file:**
     Simply double-click `index.html` to open it in your browser (Chrome, Edge, Firefox, Safari).
@@ -40,5 +40,4 @@ Since this project uses the Tailwind CSS CDN, there is **no build step** require
 /led-zeppelin-tribute
 │
 ├── index.html          # Main application file (HTML+CSS+JS)
-├── assets/             # (Optional) Folder for screenshots/images
 └── README.md           # Documentation
